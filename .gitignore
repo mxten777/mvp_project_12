@@ -1,0 +1,25 @@
+.vercel
+node_modules/
+dist/
+.vite/
+.env
+.DS_Store
+*.log
+
+# VS Code
+.vscode/
+
+# OS/IDE
+Thumbs.db
+.idea/
+
+# Build
+build/
+
+# Dependency
+package-lock.json
+yarn.lock
+
+# PWA
+public/manifest.json
+public/service-worker.js
